@@ -1,0 +1,122 @@
+@font-face {
+    font-family: 'MyFont';
+    src: url('/static/fonts/bootstrap-icons.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MyFont';
+    src: url('/static/fonts/bootstrap-icons.woff2') format('woff');
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+:root {
+    --primary: #FF5900;
+    --secondary: #197B00;
+    --light: #FFFFFF;
+    --dark: #000000;
+}
+
+/* CSS global */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1626785774573-4b799315345d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e04e00;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background-color: var(--secondary);
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #136900;
+    transform: translateY(-3px);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.portfolio-item {
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.portfolio-item:hover {
+    transform: scale(1.03);
+}
+
+.portfolio-overlay {
+    background: rgba(255, 89, 0, 0.9);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.testimonial-card {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+body.modal-open {
+  overflow-x: hidden;
+  overflow-y: auto; /* vertical toujours possible */
+}
+
+#navbar {
+    transition: transform 0.3s ease;
+}

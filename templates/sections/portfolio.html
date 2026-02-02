@@ -1,0 +1,200 @@
+<!-- Modal Portfolio -->
+<div id="portfolioModal" class="fixed inset-0 flex justify-center items-center bg-black/70 backdrop-blur-sm hidden p-4 z-[9999]">
+    
+    <div class="bg-white w-full max-w-3xl rounded-xl shadow-xl overflow-hidden transform scale-90 opacity-0 transition-all duration-300"
+         id="portfolioContent">
+
+        <!-- Header -->
+        <div class="flex justify-between items-center p-4 bg-gray-100 border-b">
+            <h2 id="projectTitle" class="text-xl font-bold text-gray-800"></h2>
+            <button id="closeModal" class="text-gray-600 hover:text-black text-2xl">&times;</button>
+        </div>
+
+        <!-- Image Viewer -->
+        <div class="relative w-full h-80 bg-black flex justify-center items-center">
+            <img id="projectImage" src="" class="max-h-full max-w-full object-contain transition-all duration-500 opacity-0 scale-95">
+            
+            <!-- Prev -->
+            <button id="prevImage" class="absolute left-2 bg-white/40 hover:bg-white text-black px-3 py-2 rounded-full">
+                <i class="fa fa-chevron-left"></i>
+            </button>
+
+            <!-- Next -->
+            <button id="nextImage" class="absolute right-2 bg-white/40 hover:bg-white text-black px-3 py-2 rounded-full">
+                <i class="fa fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Description -->
+        <div class="p-4">
+            <p id="projectDescription" class="text-gray-700 leading-relaxed"></p>
+        </div>
+
+    </div>
+</div>
+
+<!-- Mega Modal All Projects -->
+<div id="allProjectsModal" class="fixed inset-0 bg-black/70 backdrop-blur-sm hidden justify-center items-center p-4 z-[9999] overflow-auto">
+    <div id="allProjectsContent" class="bg-white w-full max-w-6xl rounded-xl shadow-xl overflow-hidden p-6 transform scale-90 opacity-0 transition-all duration-500 ease-out">
+        <div class="flex justify-between items-center mb-4">
+            <h2 class="text-2xl font-bold text-gray-800">All Projects</h2>
+            <button id="closeAllProjects" class="text-gray-600 hover:text-black text-2xl">&times;</button>
+        </div>
+        <div id="allProjectsGallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Images injectées par JS -->
+        </div>
+    </div>
+</div>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="py-20 bg-gray-50" data-aos="zoom-in">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-black">Our <span class="text-[#FF5900]">Portfolio</span></h2>
+            <div class="w-20 h-1 bg-[#197B00] mx-auto mb-6"></div>
+            <p class="text-gray-600 max-w-2xl mx-auto">Explore our recent projects and see how we've helped clients achieve their visual communication goals.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Portfolio Item 1 -->
+            <div class="portfolio-item relative rounded-lg overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="3D Product Visualization" class="w-full h-64 object-cover">
+                <div class="portfolio-overlay absolute inset-0 flex items-center justify-center flex-col p-4 text-white
+                    opacity-100 sm:opacity-0 sm:hover:opacity-100 transition-opacity duration-300">
+
+                    <h3 class="text-xl font-bold mb-2">3D Product Visualization</h3>
+                    <p class="text-center">High-quality 3D renders for e-commerce product display</p>
+                    <a href="#" 
+                        class="mt-4 px-4 py-2 bg-white text-[#FF5900] rounded-full font-medium open-project"
+                        data-title="3D Product Visualization"
+                        data-description="High-quality 3D renders for e-commerce product display."
+                        data-images='[
+                            "https://picsum.photos/800/500?random=1",
+                            "https://picsum.photos/800/500?random=2",
+                            "https://picsum.photos/800/500?random=3"
+                        ]'>
+                        View Project
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 2 -->
+            <div class="portfolio-item relative rounded-lg overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Brand Identity" class="w-full h-64 object-cover">
+                <div class="portfolio-overlay absolute inset-0 flex items-center justify-center flex-col p-4 text-white
+                    opacity-100 sm:opacity-0 sm:hover:opacity-100 transition-opacity duration-300">
+
+                    <h3 class="text-xl font-bold mb-2">Brand Identity Package</h3>
+                    <p class="text-center">Complete branding solution for a tech startup</p>
+                    <a href="#" 
+                        class="mt-4 px-4 py-2 bg-white text-[#FF5900] rounded-full font-medium open-project"
+                        data-title="3D Product Visualization"
+                        data-description="High-quality 3D renders for e-commerce product display."
+                        data-images='[
+                            "https://picsum.photos/800/500?random=1",
+                            "https://picsum.photos/800/500?random=2",
+                            "https://picsum.photos/800/500?random=3"
+                        ]'>
+                        View Project
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 3 -->
+            <div class="portfolio-item relative rounded-lg overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Corporate Website" class="w-full h-64 object-cover">
+                <div class="portfolio-overlay absolute inset-0 flex items-center justify-center flex-col p-4 text-white
+                    opacity-100 sm:opacity-0 sm:hover:opacity-100 transition-opacity duration-300">
+
+                    <h3 class="text-xl font-bold mb-2">Corporate Website</h3>
+                    <p class="text-center">Modern responsive website for financial services</p>
+                    <a href="#" 
+                        class="mt-4 px-4 py-2 bg-white text-[#FF5900] rounded-full font-medium open-project"
+                        data-title="3D Product Visualization"
+                        data-description="High-quality 3D renders for e-commerce product display."
+                        data-images='[
+                            "https://picsum.photos/800/500?random=1",
+                            "https://picsum.photos/800/500?random=2",
+                            "https://picsum.photos/800/500?random=3"
+                        ]'>
+                        View Project
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 4 -->
+            <div class="portfolio-item relative rounded-lg overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Mobile App UI" class="w-full h-64 object-cover">
+                <div class="portfolio-overlay absolute inset-0 flex items-center justify-center flex-col p-4 text-white
+                    opacity-100 sm:opacity-0 sm:hover:opacity-100 transition-opacity duration-300">
+
+                    <h3 class="text-xl font-bold mb-2">Mobile App UI</h3>
+                    <p class="text-center">User interface design for fitness tracking application</p>
+                    <a href="#" 
+                        class="mt-4 px-4 py-2 bg-white text-[#FF5900] rounded-full font-medium open-project"
+                        data-title="3D Product Visualization"
+                        data-description="High-quality 3D renders for e-commerce product display."
+                        data-images='[
+                            "https://picsum.photos/800/500?random=1",
+                            "https://picsum.photos/800/500?random=2",
+                            "https://picsum.photos/800/500?random=3"
+                        ]'>
+                        View Project
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 5 -->
+            <div class="portfolio-item relative rounded-lg overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" alt="Architectural Visualization" class="w-full h-64 object-cover">
+                <div class="portfolio-overlay absolute inset-0 flex items-center justify-center flex-col p-4 text-white
+                    opacity-100 sm:opacity-0 sm:hover:opacity-100 transition-opacity duration-300">
+
+                    <h3 class="text-xl font-bold mb-2">Architectural Visualization</h3>
+                    <p class="text-center">3D renderings for luxury residential development</p>
+                    <a href="#" 
+                        class="mt-4 px-4 py-2 bg-white text-[#FF5900] rounded-full font-medium open-project"
+                        data-title="3D Product Visualization"
+                        data-description="High-quality 3D renders for e-commerce product display."
+                        data-images='[
+                            "https://picsum.photos/800/500?random=1",
+                            "https://picsum.photos/800/500?random=2",
+                            "https://picsum.photos/800/500?random=3"
+                        ]'>
+                        View Project
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 6 -->
+            <div class="portfolio-item relative rounded-lg overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Explainer Video" class="w-full h-64 object-cover">
+                <div class="portfolio-overlay absolute inset-0 flex items-center justify-center flex-col p-4 text-white
+                    opacity-100 sm:opacity-0 sm:hover:opacity-100 transition-opacity duration-300">
+
+                    <h3 class="text-xl font-bold mb-2">Explainer Video</h3>
+                    <p class="text-center">Animated video for SaaS product marketing</p>
+                    <a href="#" 
+                        class="mt-4 px-4 py-2 bg-white text-[#FF5900] rounded-full font-medium open-project"
+                        data-title="3D Product Visualization"
+                        data-description="High-quality 3D renders for e-commerce product display."
+                        data-images='[
+                            "https://picsum.photos/800/500?random=1",
+                            "https://picsum.photos/800/500?random=2",
+                            "https://picsum.photos/800/500?random=3"
+                        ]'>
+                        View Project
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-12">
+            <a href="#" id="viewAllProjectsBtn" class="btn-primary text-white font-bold py-3 px-8 rounded-full inline-block">
+                View All Projects
+            </a>
+        </div>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/portfolio-modal.js') }}"></script>

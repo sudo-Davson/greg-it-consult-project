@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREG MEDIA & I.T. CONSULT - Computer Graphics Specialists</title>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <link href="{{ url_for('static', filename='src/output.css') }}" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="font-sans">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="bg-white shadow-md fixed top-0 left-0 w-full z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="text-2xl font-bold text-black mr-2">
+                    <span class="text-[#FF5900]">GREG</span> <span class="text-[#197B00]">MEDIA</span>
+                </div>
+                <span class="text-sm text-gray-600 hidden md:block">& I.T. CONSULT</span>
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-black font-medium">Home</a>
+                <a href="#services" class="nav-link text-black font-medium">Services</a>
+                <a href="#portfolio" class="nav-link text-black font-medium">Portfolio</a>
+                <a href="#about" class="nav-link text-black font-medium">About</a>
+                <a href="#contact" class="nav-link text-black font-medium">Contact</a>
+            </div>
+
+           <!-- Bouton mobile fixé -->
+            <div class="md:hidden fixed top-4 right-4 z-50">
+                <button class="mobile-menu-button">
+                    <i class="fas fa-bars text-2xl text-black"></i>
+                </button>
+            </div>
+
+            <!-- Menu overlay scrollable -->
+            <div class="mobile-menu hidden fixed top-0 left-0 w-full h-screen bg-white z-40 overflow-y-auto">
+                <a href="#home" class="block py-4 px-6 text-black font-medium border-b">Home</a>
+                <a href="#services" class="block py-4 px-6 text-black font-medium border-b">Services</a>
+                <a href="#portfolio" class="block py-4 px-6 text-black font-medium border-b">Portfolio</a>
+                <a href="#about" class="block py-4 px-6 text-black font-medium border-b">About</a>
+                <a href="#contact" class="block py-4 px-6 text-black font-medium border-b">Contact</a>
+            </div>
+
+
+    </nav>
+
+
+    {% block content %}
+    {% endblock %}
+
+    <button id="backToTop" class="hidden fixed bottom-8 right-8 bg-[#FF5900] text-white p-3 rounded-full shadow-lg transition duration-300">↑</button>
+
+
+    <!-- Script pour l'Animation de la page -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+
+</body>
+</html>
