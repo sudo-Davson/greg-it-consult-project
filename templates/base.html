@@ -30,7 +30,7 @@
                 <a href="#contact" class="nav-link text-black font-medium">Contact</a>
             </div>
 
-           <!-- Bouton mobile fixé -->
+            <!-- Bouton mobile fixe -->
             <div class="md:hidden fixed top-4 right-4 z-50">
                 <button class="mobile-menu-button">
                     <i class="fas fa-bars text-2xl text-black"></i>
@@ -45,21 +45,30 @@
                 <a href="#about" class="block py-4 px-6 text-black font-medium border-b">About</a>
                 <a href="#contact" class="block py-4 px-6 text-black font-medium border-b">Contact</a>
             </div>
-
-
     </nav>
 
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="container mx-auto px-6 pt-24">
+        {% for category, message in messages %}
+            {% if category == 'success' %}
+            <div class="mb-3 rounded-md bg-green-50 border border-green-200 text-green-800 px-4 py-3 text-sm">{{ message }}</div>
+            {% else %}
+            <div class="mb-3 rounded-md bg-red-50 border border-red-200 text-red-800 px-4 py-3 text-sm">{{ message }}</div>
+            {% endif %}
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% endwith %}
 
     {% block content %}
     {% endblock %}
 
-    <button id="backToTop" class="hidden fixed bottom-8 right-8 bg-[#FF5900] text-white p-3 rounded-full shadow-lg transition duration-300">↑</button>
-
+    <button id="backToTop" class="hidden fixed bottom-8 right-8 bg-[#FF5900] text-white p-3 rounded-full shadow-lg transition duration-300">Top</button>
 
     <!-- Script pour l'Animation de la page -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
-    
 
 </body>
 </html>

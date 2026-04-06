@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function() {
         } else {
             menuIcon.classList.remove("fa-bars");
             menuIcon.classList.add("fa-times");
-            document.body.style.overflow = "hidden"; // empêche scroll de la page principale
+            document.body.style.overflow = "hidden"; // empeche scroll de la page principale
         }
     });
 
